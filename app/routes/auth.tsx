@@ -3,7 +3,7 @@ import { useLocation, useNavigate } from "react-router";
 import { usePuterStore } from "~/lib/puter"
 
 export const meta = () => ([
-    { title: 'Resumind | Auth' },
+    { title: 'Resumacy | Auth' },
     { name: 'description', content: 'log into your account' }
 ])
 
